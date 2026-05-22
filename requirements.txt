@@ -1,0 +1,14 @@
+streamlit
+torch
+torchvision
+torchaudio
+pillow
+pandas
+opencv-python
+ultralytics
+tqdm
+seaborn
+nltk
+matplotlib
+pyyaml
+psutil

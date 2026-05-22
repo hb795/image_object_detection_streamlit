@@ -1,0 +1,6 @@
+LunaVenv/
+__pycache__/
+*.pyc
+yolov5s.pt
+README.html
+README_files/
